@@ -1,6 +1,8 @@
 {
   "date": "2026-12-22",
-  "fired": [],
+  "fired": [
+    "NVDA:mover"
+  ],
   "news": [
     "dd1bbe35-1782-49fb-9efc-a1cd7faa6819",
     "35d99a57-f4df-4685-a54a-116c860da5a5",
@@ -646,6 +648,20 @@
     "2cf6ec1e-a30f-3f22-9c16-9772cc72f91d",
     "86405da7-be57-327c-a21f-42fac8bfe617",
     "33c13571-2167-35df-ae0b-fa7b4b6ee4fa",
-    "3c1ea5cb-ac45-313a-b670-ab27bd82bf4d"
+    "3c1ea5cb-ac45-313a-b670-ab27bd82bf4d",
+    "654a4548-42b7-32cf-8e29-d37a19f07e98",
+    "3f37387d-4525-3402-9d2e-4098e49e5f24",
+    "95bdadca-4c29-34d1-a749-5c16310e4da2",
+    "20a262f9-6141-3639-9afe-228fab2ed9a7",
+    "3c888f43-50f4-39bb-8c29-08a942155032",
+    "d9b81adc-5fd8-46d3-a547-144d6cce580c",
+    "5cde79d4-0919-46ec-af7c-c1c2c2c3cca1",
+    "680afd5f-b9f0-3435-afcb-dc590f8eee72",
+    "fb0ebc1d-d415-33f5-9284-9215a9d0ae89",
+    "92e80596-9251-3beb-9ed1-a315b311a25c",
+    "46713f8b-e3d2-4cc5-af1a-0563338b476a",
+    "f9379731-9c9c-49d3-ab75-c6c4d385abc7",
+    "fbc19902-3492-4f6b-8c54-7b67f499babf",
+    "27b8acc7-b235-4f94-8b24-b44ef2b249ab"
   ]
 }
